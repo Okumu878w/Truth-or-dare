@@ -87,8 +87,8 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);ba
 </main>
 <script>
 var $=function(i){return document.getElementById(i)};
-var LABELS={fun:"😂 Fun",mem:"📸 Memories",deep:"🌙 Deep",flirty:"🔥 Flirty"};
-var sel={fun:1,mem:1,deep:1,flirty:1},ws,st=null,over=false,retry=null;
+var LABELS={fun:"😂 Fun",mem:"📸 Memories",deep:"🌙 Deep",flirty:"🔥 Flirty",future:"🌍 Future",wyr:"🤔 Would You Rather"};
+var sel={fun:1,mem:1,deep:1,flirty:1,future:1,wyr:1},ws,st=null,over=false,retry=null;
 var store={get:function(){try{return JSON.parse(localStorage.getItem("tod")||"null")}catch(e){return null}},
  set:function(v){try{localStorage.setItem("tod",JSON.stringify(v))}catch(e){}},
  clear:function(){try{localStorage.removeItem("tod")}catch(e){}}};
